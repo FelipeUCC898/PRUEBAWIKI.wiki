@@ -1,8 +1,12 @@
-# PROYECTO (NOMBRE DEL PROYECTO)
+# LinkedinPirata
 
-* # INTEGRANTES:
-* TAL CORREO: ____@gmail.com
-* TAL correo: ____@gmail.com
-* TAL correo: ____@gmail.com
+# INTEGRANTES:
+* Johnatan Matheu Ruales Galvis; Correo: 
 
-## Titulo proyecto
+* Luis Esteban Castillo Pedroza; Correo:
+
+* Alejandro España Meza; Correo: 
+
+* Felipe Narvaez Gomez; Correo: 
+
+
