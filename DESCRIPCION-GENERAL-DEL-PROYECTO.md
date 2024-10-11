@@ -19,10 +19,7 @@
 ## 2.6 Documentacion De Usuarios
 * <No Aplica>
 ## 2.7 Supuestos y dependencias
-* <List any assumed factors (as opposed to known facts) that could affect the requirements stated
-in the SRS. These could include third-party or commercial components that you plan to use,
-issues around the development or operating environment, or constraints. The project could be
-affected if these assumptions are incorrect, are not shared, or change. Also identify any
-dependencies the project has on external factors, such as software components that you intend
-to reuse from another project, unless they are already documented elsewhere (for example, in the
-vision and scope document or the project plan).>
+* <Se asume que los servicios de terceros (como APIs de verificación de credenciales, importación de datos desde plataformas externas y redes sociales) estarán disponibles y funcionando de manera estable. La plataforma depende de la correcta integración con estos servicios, y cualquier cambio o interrupción en estos podría afectar la funcionalidad de la web.
+Se asume que los servicios de almacenamiento en la nube (como AWS S3 o Azure Blob Storage) estarán disponibles para almacenar archivos multimedia subidos por los usuarios.
+Se asume que la infraestructura de red tendrá un rendimiento adecuado y estable para garantizar la disponibilidad y velocidad de carga del sitio.
+Se asume que los sistemas de base de datos utilizados (por ejemplo, bases de datos NoSQL o relacionales) estarán disponibles y correctamente mantenidos para garantizar la integridad y disponibilidad de los datos del usuario. Cualquier fallo en la base de datos podría impactar negativamente en la experiencia del usuario y en la disponibilidad de la plataforma.>
