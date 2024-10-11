@@ -19,7 +19,7 @@
 ## 2.6 Documentacion De Usuarios
 * <No Aplica>
 ## 2.7 Supuestos y dependencias
-<List any assumed factors (as opposed to known facts) that could affect the requirements stated
+* <List any assumed factors (as opposed to known facts) that could affect the requirements stated
 in the SRS. These could include third-party or commercial components that you plan to use,
 issues around the development or operating environment, or constraints. The project could be
 affected if these assumptions are incorrect, are not shared, or change. Also identify any
