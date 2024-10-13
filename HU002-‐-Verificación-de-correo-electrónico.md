@@ -9,4 +9,4 @@
 ||#el campo de código de verificación no puede estar vacío|
 ||#el código ingresado debe coincidir con el código que se envió al correo de lo contrario marcar error|
 ||#el campo correo no puede tener más de 50 caracteres|
-||![mockup2](https://github.com/user-attachments/assets/d9270c36-9614-4cb6-9e07-8e2e809fb298)|
+|Muckup|![mockup2](https://github.com/user-attachments/assets/d9270c36-9614-4cb6-9e07-8e2e809fb298)|
