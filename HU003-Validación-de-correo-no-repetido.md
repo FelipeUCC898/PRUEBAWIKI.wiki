@@ -1,5 +1,5 @@
 
-|indentificador      |hu003               |
+|indentificador      |HU003               |
 |--------------------|--------------------|
 |Titulo              |validación de correo no repetido|
 |Descripción         |Como usuario nuevo, quiero ser notificado si mi correo electrónico ya está registrado, de manera que pueda evitar intentar crear una cuenta duplicada.|
