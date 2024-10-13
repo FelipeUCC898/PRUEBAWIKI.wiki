@@ -9,5 +9,4 @@
 ||#El campo de código no puede estar vacío|
 ||#El usuario podrá re enviar el código de verificación|
 ||#La opción del medio por el cual quiere recibir el código no puede estar vacía|
-
-|mockup|![mockupp5](https://github.com/user-attachments/assets/a8a6c00c-926c-412c-b65c-3325b6d32cff)|
+|mockup||
