@@ -5,6 +5,7 @@
 |Descripción         |Como usuario registrado, quiero iniciar sesión utilizando mi dirección de correo electrónico y contraseña, de manera que pueda acceder a mi cuenta.
 |criterios de aceptación|#El campo de correo no puede estar vacío de lo contrario mostrar error|
 ||#El campo de contraseña no puede estar vacío |
+||#El correo ingresado se debe ser valido|
 ||#El correo ingresado se debe encontrar en la base de datos|
 ||#La contraseña debe coincidir con la que se tiene registrada en la base de datos asociada al correo|
 ||#El campo del captcha no puede estar vacío|
