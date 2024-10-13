@@ -1,3 +1,4 @@
+
 |indentificador      |hu003               |
 |--------------------|--------------------|
 |Titulo              |validación de correo no repetido|
@@ -6,4 +7,4 @@
 ||#El usuario podrá saber que el correo esta registrado atreves de un mensaje de pantalla|
 ||#El botón de registrar se bloquea y no permite la creación de la cuenta|
 
-|Muckup|![mockup2](https://github.com/user-attachments/assets/d9270c36-9614-4cb6-9e07-8e2e809fb298)|
+|Muckup|![mockup3](https://github.com/user-attachments/assets/79d99efc-91e3-48fa-9976-94b783c83bc4)|
