@@ -7,7 +7,7 @@
 
 * Luis Esteban Castillo Pedroza; Correo:
 
-* Alejandro España Meza; Correo: 
+* Alejandro España Meza; Correo: alejandro.espaname@campusucc.edu.co
 
 * Felipe Narvaez Gomez; Correo: 
 
