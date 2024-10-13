@@ -1,4 +1,4 @@
-|indentificador      |hu001               |
+|indentificador      |HU001               |
 |--------------------|--------------------|
 |Titulo              | Registro de cuenta |
 |Descripción         | Como usuario nuevo, quiero registrar una cuenta utilizando mi dirección de correo electrónico, de manera que pueda acceder al sistema después|
