@@ -10,4 +10,4 @@
 ||#el código ingresado debe coincidir con el código que se envió al correo de lo contrario marcar error|
 ||#el campo correo no puede tener más de 50 caracteres|
 
-|Mockup           |![mockup2](https://github.com/user-attachments/assets/60460234-6a0e-4fbe-84c4-6fd8d43e96ae)|
+||Mockup           |![mockup2](https://github.com/user-attachments/assets/60460234-6a0e-4fbe-84c4-6fd8d43e96ae)|
