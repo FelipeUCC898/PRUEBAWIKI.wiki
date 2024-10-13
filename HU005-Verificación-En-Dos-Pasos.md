@@ -10,5 +10,5 @@
 ||#El usuario podrá re enviar el código de verificación|
 ||#La opción del medio por el cual quiere recibir el código no puede estar vacía|
 
-|Mockup|![mockup3](https://github.com/user-attachments/assets/fb66ce43-abb4-4117-9812-7e30d3eb7f1a)|
+|mockup|![mockupp5](https://github.com/user-attachments/assets/a8a6c00c-926c-412c-b65c-3325b6d32cff)|
 |Autor|Johnatan Matheu Ruales Galvis|
