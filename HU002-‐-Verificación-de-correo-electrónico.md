@@ -1,4 +1,4 @@
-|indentificador      |hu002               |
+|indentificador      |HU002               |
 |--------------------|--------------------|
 |Titulo              |Verificación de correo electrónico|
 |Descripción         |Como usuario nuevo, quiero recibir un enlace de verificación en mi correo electrónico, de manera que pueda validar mi cuenta y completar mi registro.|
