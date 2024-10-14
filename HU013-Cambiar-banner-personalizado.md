@@ -1,7 +1,7 @@
 
 |indentificador      |HU013               |
 |--------------------|--------------------|
-|Titulo              |inicio de sesión|
+|Titulo              |Cambiar banner personalizado|
 |Descripción         |Como usuario registrado, quiero poder cambiar mi banner personalizado, de manera que pueda actualizar la apariencia de mi perfil cuando lo desee.|
 |criterios de aceptación|#El sistema debe proporcionar un botón o área visible en la página de perfil que permita al usuario cambiar su banner personalizado.|
 ||#El sistema debe permitir al usuario seleccionar un nuevo archivo de imagen desde su dispositivo para reemplazar el banner actual.|
