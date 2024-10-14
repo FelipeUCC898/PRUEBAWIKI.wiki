@@ -1,4 +1,3 @@
-
 |indentificador      |HU005               |
 |--------------------|--------------------|
 |Titulo              |Verificación En Dos Pasos|
