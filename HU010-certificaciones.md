@@ -2,12 +2,17 @@
 |--------------------|--------------------|
 |Titulo              |certificaciones|
 |Descripción         |Como usuario registrado, quiero ingresar mis certificaciones, de manera que pueda mostrar mis capacidades en mi perfil profesional|
-|criterios de aceptación|#El usuario puede activar y desactivar esta autentificación|
-||#La autentificación se realizara atreves de un SMS al número telefónico o un correo|
-||#El código que se le proporcionara al usuario solo servirá durante 5 minutos|
-||#El campo de código no puede estar vacío|
-||#El usuario podrá re enviar el código de verificación|
-||#La opción del medio por el cual quiere recibir el código no puede estar vacía|
+|criterios de aceptación|#El campo nombre completo no debe estar vacío de lo contrario marcar error|
+||#El campo nombre completo no debe superar más de 50 caracteres|
+||#El campo documento de identidad no debe estar vacío de lo contrario marcar error|
+||#El campo documento de identidad no debe superar más de 20 caracteres|
+||#El campo organización emisora no debe estar vacío de lo contrario marcar error|
+||#El campo organización emisora no debe superar más de 50 caracteres|
+||#El campo número de certificación no debe estar vacío de lo contrario marcar error|
+||#El campo número de certificación no debe superar más de 50 caracteres|
+||#El campo donde se carga la imagen de la certificación no puede estar vacío”|
+||#El campo cargar imagen de certificación solo admite archivos PNG, JPG y PDF|
+
 |mockup|![certificaciones](https://github.com/user-attachments/assets/738af97b-1659-45ff-8966-5b75a75ca576)|
 |autor|Johnatan Matheu Ruales Galvis|
 
