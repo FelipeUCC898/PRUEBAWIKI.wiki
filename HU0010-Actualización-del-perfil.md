@@ -1,4 +1,4 @@
-|indentificador      |HU0011               |
+|indentificador      |HU0010               |
 |--------------------|--------------------|
 |Titulo              |Actualización del perfil|
 |Descripción         |Como usuario registrado, quiero actualizar cualquier campo de mi perfil profesional en cualquier momento, de manera que pueda mantener mi información al día.|
