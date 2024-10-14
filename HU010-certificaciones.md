@@ -12,7 +12,6 @@
 ||#El campo número de certificación no debe superar más de 50 caracteres|
 ||#El campo donde se carga la imagen de la certificación no puede estar vacío”|
 ||#El campo cargar imagen de certificación solo admite archivos PNG, JPG y PDF|
-
 |mockup|![certificaciones](https://github.com/user-attachments/assets/738af97b-1659-45ff-8966-5b75a75ca576)|
 |autor|Johnatan Matheu Ruales Galvis|
 
