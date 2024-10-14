@@ -1,7 +1,7 @@
 |indentificador      |HU010               |
 |--------------------|--------------------|
 |Titulo              |certificaciones|
-|Descripción         |como usuario quiero publicar mis certificaciones en el fin de que las empresas se interesen mas en mi|
+|Descripción         |Como usuario registrado, quiero ingresar mis certificaciones, de manera que pueda mostrar mis capacidades en mi perfil profesional|
 |criterios de aceptación|#El usuario puede activar y desactivar esta autentificación|
 ||#La autentificación se realizara atreves de un SMS al número telefónico o un correo|
 ||#El código que se le proporcionara al usuario solo servirá durante 5 minutos|
