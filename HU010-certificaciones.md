@@ -1,6 +1,6 @@
 |indentificador      |HU010               |
 |--------------------|--------------------|
-|Titulo              |certificaciones|
+|Titulo              |Certificaciones|
 |Descripción         |Como usuario registrado, quiero ingresar mis certificaciones, de manera que pueda mostrar mis capacidades en mi perfil profesional|
 |criterios de aceptación|#El campo nombre completo no debe estar vacío de lo contrario marcar error|
 ||#El campo nombre completo no debe superar más de 50 caracteres|
