@@ -1,4 +1,4 @@
-|indentificador      |HU009               |
+|indentificador      |HU008               |
 |--------------------|--------------------|
 |Titulo              |perfil de usuario|
 |Descripción         |#El sistema debe permitir al usuario ingresar información básica, incluyendo campos como: Nombre completo, Título profesional, Experiencia laboral ect|
