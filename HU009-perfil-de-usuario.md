@@ -1,6 +1,6 @@
 |indentificador      |HU009               |
 |--------------------|--------------------|
-|Titulo              |validación de correo no repetido|
+|Titulo              |perfil de usuario|
 |Descripción         |#El sistema debe permitir al usuario ingresar información básica, incluyendo campos como: Nombre completo, Título profesional, Experiencia laboral ect|
 ||#Los campos de nombre y de título son obligatorios marcar un anuncio emergente en caso de que este vacío |
 ||#El nombre debe tener un límite de 50 caracteres |
