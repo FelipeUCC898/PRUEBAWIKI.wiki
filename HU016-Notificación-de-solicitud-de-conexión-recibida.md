@@ -7,6 +7,7 @@
 ||Si el usuario está usando un dispositivo móvil, la notificación debe mostrarse a través de un sistema de alertas o notificaciones push|
 ||#La notificación debe incluir el nombre del usuario que envió la solicitud de conexión |
 ||#Las notificaciones pueden verse en un menu en la parte superior derecha|
-|mockup|![Untitled-9](https://github.com/user-attachments/assets/afdf21df-f242-4bc4-a6d3-fe2e900b58bd)|
+|mockup|![Untitled-10](https://github.com/user-attachments/assets/9c68deed-93ae-43c8-a388-3243f29cdc42)|
 |autor|Johnatan Matheu Ruales Galvis|
+
 
