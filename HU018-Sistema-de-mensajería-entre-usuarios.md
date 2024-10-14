@@ -1,4 +1,4 @@
-|indentificador      |HU019               |
+|identificador      |HU018               |
 |--------------------|--------------------|
 |Titulo              |Sistema de mensajería entre usuarios|
 |Descripción         |Como usuario registrado, quiero poder enviar y recibir mensajes a otros usuarios, de manera que pueda comunicarme de manera privada dentro de la plataforma.|
