@@ -16,4 +16,4 @@
 ||#El campo de captcha no puede estar vacío|
 ||#El captcha debe estar correcto|
 |mockup|![mockup7](https://github.com/user-attachments/assets/4ccb3554-0274-4346-8ca5-c627e28aeef4)|
-|autor|Johnatan Matheu Ruales Galvis|
+|autor|Johnatan Matheu Ruales Galvis / Alejandro España Meza|
