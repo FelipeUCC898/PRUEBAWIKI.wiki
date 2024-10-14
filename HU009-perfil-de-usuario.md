@@ -8,5 +8,6 @@
 ||#La experiencia laboral debe permitir hasta 500 caracteres|
 ||#En caso de ser imagenes de perfil el usuario solo podrá usar formato JPEG,PNG con un tamño máximo de 8 mb y una resolución de 1584 x 396 píxeles|
 ||#En caso de imágenes en publicaciones el usuario solo podrá usar formato JPEG, PNG, GIF con un tamño máximo de 5 mb y una resolución de 1200 x 627 píxeles|
+||#El usuario puede editar su perfil cundo quiera usando el botón editar perfil|
 |Mockup|![perfil](https://github.com/user-attachments/assets/8a92abc9-0dac-45e6-8daa-e0c75c1bf509)|
 |Autor|Johnatan Matheu Ruales Galvis|
