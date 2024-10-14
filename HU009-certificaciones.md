@@ -1,4 +1,4 @@
-|indentificador      |HU010               |
+|indentificador      |HU009               |
 |--------------------|--------------------|
 |Titulo              |Certificaciones|
 |Descripción         |Como usuario registrado, quiero ingresar mis certificaciones, de manera que pueda mostrar mis capacidades en mi perfil profesional|
