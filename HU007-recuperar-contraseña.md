@@ -1,7 +1,7 @@
 |indentificador      |HU007               |
 |--------------------|--------------------|
-|Titulo              |incriptar contraseña|
-|Descripción         |Como administrador del sistema, quiero que las contraseñas estén encriptadas en la base de datos, de manera que se garantice la seguridad de la información de los usuarios.|
+|Titulo              |recuperar contraseña|
+|Descripción         |Como usuario que ha olvidado su contraseña, quiero recuperarla mediante un código a mi correo electrónico, de manera que pueda restablecer mi acceso al sistema|
 |criterios de aceptación|el cambio de contraseña solo se realizara si el código de verificación está bien|
 ||el usuario podrá presionar el botón de "olvidaste tu contraseña|
 ||el usuario tendrá que resolver un captcha por seguridad|
