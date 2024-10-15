@@ -10,8 +10,6 @@
 ||El tamaño maximo de video es de 100 mb|
 ||El tamaño maximo de documentos es de 15 mb|
 ||El sistema debe validar el tipo de archivo antes de subirlo. Si el archivo no es compatible, debe mostrar un mensaje de error: “Este tipo de archivo no está permitido”.|
-||El sisstema debe preguntar dovs veces antes de realizar la publicacion |
-
-||#En caso de que el usuario quiera eliminar la foto de perfil el sistema debe confirmar preguntar dos veces|
+||El sisstema debe preguntar dovs veces antes de realizar la publicación |
 |mockup|![Untitled-14](https://github.com/user-attachments/assets/04cb56c7-0fdd-4385-8bfe-2e5ad3deb9e4)|
 |autor|Johnatan Matheu Ruales Galvis|
