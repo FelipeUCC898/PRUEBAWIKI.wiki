@@ -3,7 +3,7 @@
 
 
 # INTEGRANTES:
-* Johnatan Matheu Ruales Galvis; Correo: 
+* Johnatan Matheu Ruales Galvis; Correo: johnatan.ruales@campusucc.edu.co
 
 * Luis Esteban Castillo Pedroza; Correo:
 
