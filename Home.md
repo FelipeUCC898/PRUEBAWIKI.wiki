@@ -5,10 +5,10 @@
 # INTEGRANTES:
 * Johnatan Matheu Ruales Galvis; Correo: johnatan.ruales@campusucc.edu.co
 
-* Luis Esteban Castillo Pedroza; Correo:
+* Luis Esteban Castillo Pedroza; Correo: luis.castillope@campusucc.edu.co
 
 * Alejandro España Meza; Correo: alejandro.espaname@campusucc.edu.co
 
-* Felipe Narvaez Gomez; Correo: 
+* Felipe Narvaez Gomez; Correo: felipe.narvaezg@campusucc.edu.co 
 
 
