@@ -14,5 +14,5 @@
 ||#El usuario puede editar su educación|
 ||#El campo educación| puede quedar vacío|
 |mockup|![edicion de perfil](https://github.com/user-attachments/assets/db011ebf-647d-429b-880c-f11bed8d8d12)|
-|autor|Johnatan Matheu Ruales Galvis|
+|autor|Luis Esteban Castillo Pedroza|
 
