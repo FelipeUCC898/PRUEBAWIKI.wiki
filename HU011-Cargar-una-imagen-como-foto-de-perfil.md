@@ -12,4 +12,4 @@
 ||#El usuario debe tener la opción de eliminar su foto de perfil|
 ||#En caso de que el usuario quiera eliminar la foto de perfil el sistema debe confirmar preguntar dos veces|
 |mockup|![foto de perfil](https://github.com/user-attachments/assets/0bf4d51d-f1db-4902-87f9-1eecfa6d0845)|
-|autor|Johnatan Matheu Ruales Galvis|
+|autor|Alejandro España Meza|
