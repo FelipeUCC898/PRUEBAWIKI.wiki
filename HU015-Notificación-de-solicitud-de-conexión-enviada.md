@@ -7,4 +7,4 @@
 ||#Si el usuario intenta enviar una solicitud de conexión a alguien con quien ya ha enviado una solicitud, el sistema debe notificar: “Ya has enviado una solicitud de conexión a este usuario"|
 ||#El usuario puede cancelar la solicitud|
 |Mockup|![Untitled-8](https://github.com/user-attachments/assets/78028b4d-ecbd-4fa1-8afb-2f18d4fd8636)|
-|Autor|Johnatan Matheu Ruales Galvis|
+|Autor|Alejandro España Meza|
