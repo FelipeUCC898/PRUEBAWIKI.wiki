@@ -11,4 +11,4 @@
 ||#El campo del captcha no puede estar vacío|
 ||#Lo escrito en el campo del captcha debe coincidir con lo que dice el captcha|
 |Muckup|![mockup5](https://github.com/user-attachments/assets/5141124c-e0f8-4503-bfbf-e20043038765)|
-|Autor|Johnatan Matheu Ruales Galvis|
+|Autor|Johnatan Matheu Ruales Galvis-Alejandro España Meza- Luis Esteban Castillo- Felipe Narvaez Gomez|
