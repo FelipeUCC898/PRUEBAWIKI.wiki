@@ -9,4 +9,4 @@
 ||#El usuario podrá re enviar el código de verificación|
 ||#La opción del medio por el cual quiere recibir el código no puede estar vacía|
 |mockup|![mockupp5](https://github.com/user-attachments/assets/2069b88e-c42b-4532-9979-3c81f1eade87)|
-|autor|Johnatan Matheu Ruales Galvis-Alejandro España Meza- Luis Esteban Castillo- Felipe Narvaez Gomez|
+|autor|Johnatan Matheu Ruales Galvis|
