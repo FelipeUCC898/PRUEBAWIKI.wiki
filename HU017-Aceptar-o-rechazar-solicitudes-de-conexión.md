@@ -7,5 +7,5 @@
 ||Una vez que el usuario acepte o rechace una solicitud, el sistema debe mostrar un mensaje de confirmación|
 ||Si el usuario rechaza una solicitud, el remitente debe poder enviar otra solicitud|
 |Mockup|![Untitled-9](https://github.com/user-attachments/assets/2e1ab7ec-c558-41b7-804c-f635c1468992)|
-|Autor|Johnatan Matheu Ruales Galvis|
+|Autor|Felipe Narvaez Gomez|
 
