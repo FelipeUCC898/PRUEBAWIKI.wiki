@@ -10,4 +10,4 @@
 ||#En caso de imágenes en publicaciones el usuario solo podrá usar formato JPEG, PNG, GIF con un tamño máximo de 5 mb y una resolución de 1200 x 627 píxeles|
 ||#El usuario puede editar su perfil cundo quiera usando el botón editar perfil|
 |Mockup|![perfil](https://github.com/user-attachments/assets/8a92abc9-0dac-45e6-8daa-e0c75c1bf509)|
-|Autor|Luis Esteban Castillo Pedroza|
+|Autor|Johnatan Matheu Ruales Galvis-Alejandro España Meza- Luis Esteban Castillo- Felipe Narvaez Gomez|
