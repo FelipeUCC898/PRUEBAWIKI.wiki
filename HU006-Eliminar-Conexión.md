@@ -7,5 +7,5 @@
 ||#El sistema debe preguntar dos veces antes de eliminar la conexión|
 ||#El eliminar una conexión el sistema debe quitar esa conexión de la lista de conexiones|
 |mockup|![eliminar mensaje](https://github.com/user-attachments/assets/534960c9-fd40-44b5-a0ce-2348104c3a85)|
-|autor|Luis Esteban Castillo Pedroza|
+|autor|Johnatan Matheu Ruales Galvis-Alejandro España Meza- Luis Esteban Castillo- Felipe Narvaez Gomez|
 
