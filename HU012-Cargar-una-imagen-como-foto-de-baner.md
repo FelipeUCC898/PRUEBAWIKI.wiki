@@ -12,4 +12,4 @@
 ||#El usuario debe tener la opción de eliminar su foto de baner|
 ||#En caso de que el usuario quiera eliminar la foto de baner el sistema debe confirmar preguntar dos veces|
 |mockup|![Untitled-5](https://github.com/user-attachments/assets/b0e5898f-3ffe-4163-a03f-496369da989a)|
-|autor|Johnatan Matheu Ruales Galvis|
+|autor|Alejandro España Meza|
