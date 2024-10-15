@@ -8,6 +8,6 @@
 ||#La notificación debe incluir el nombre del usuario que envió la solicitud de conexión |
 ||#Las notificaciones pueden verse en un menu en la parte superior derecha|
 |mockup|![Untitled-10](https://github.com/user-attachments/assets/9c68deed-93ae-43c8-a388-3243f29cdc42)|
-|autor|Johnatan Matheu Ruales Galvis|
+|autor|Felipe Narvaez Gomez|
 
 
