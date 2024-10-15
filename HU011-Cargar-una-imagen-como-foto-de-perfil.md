@@ -1,4 +1,4 @@
-|indentificador      |HU011               |
+|identificador      |HU011               |
 |--------------------|--------------------|
 |Titulo              |Cargar una imagen como foto de perfil|
 |Descripción         |Como usuario registrado, quiero cargar una imagen como foto de perfil, de manera que pueda personalizar mi cuenta y ser fácilmente reconocido en la plataforma.|
