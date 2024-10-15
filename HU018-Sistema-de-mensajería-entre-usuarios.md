@@ -13,4 +13,4 @@
 ||El numero maximo de caracteres de un mensaje es de 2000 caracteres|
 ||El tamaño máximo de archivos multimedia que se pueden enviar entre usurarios es de 200 mb|
 |Mockup|![Untitled-11](https://github.com/user-attachments/assets/23f071f7-76c9-40a5-8cf5-f508729e91cf)|
-|Autor|Johnatan Matheu Ruales Galvis|
+|Autor|Felipe Narvaez Gomez|
