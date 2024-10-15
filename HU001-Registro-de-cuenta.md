@@ -19,4 +19,4 @@
 ||#la fecha debe estar organizada de forma día/mes/año y todos los campo deben estar llenos |
 ||#el contenido del campo confirmar contraseña debe ser igual al contenido en el campo contraseña de lo contrario marcar error |
 |Mockup           |![mockup1](https://github.com/user-attachments/assets/00918d99-be90-4e23-86e4-4022fcabd831)|
-|Autor|Johnatan Matheu Ruales Galvis-Alejandro España Meza- Luis Esteban Castillo- Felipe Narvaez Gomez|
+|Autor|Johnatan Matheu Ruales Galvis|
