@@ -7,5 +7,5 @@
 ||El sistema debe impedir que el usuario envíe una nueva solicitud a un mismo usuario si ya se ha enviado una|
 ||El usuario debe tener la opción de cancelar una solicitud de conexión|
 |Mockup|![Untitled-7](https://github.com/user-attachments/assets/db52e476-cdd1-4628-befe-54bd1270b375))
-|Autor|Johnatan Matheu Ruales Galvis|
+|Autor|Alejandro España Meza|
 
